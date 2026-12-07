@@ -1,0 +1,92 @@
+<!-- jalayah reed and emma cansino baby name generator -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Baby Name Generator</title>
+    <link rel="stylesheet" href="bng.css">
+</head>
+<!--body: images for display-->
+<body>
+    <img src="stork.png" alt="stork picture" class="stork-image">
+    <img src="moon.png" alt="sleepy moon picture" class="moon-image">
+    <div class="container">
+        <div id="content" class="content">
+            <h1>Baby Name Generator</h1>
+            <div class="app-description">
+                <p>This app helps you generate baby names based on your preferences. Happy naming!</p>
+            </div>
+<!--Drop down menu for gender options-->
+            <form action="#" id="generate-names">
+                <label for="gender">Gender:</label>
+                <select class="u-full-width" id="gender">
+                    <option value="">-- Select --</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="unisex">Unisex</option>
+                </select>
+<!--Drop down menu for alphabet options for users-->
+                <label for="letter">Choose a letter:</label>
+                <select id="letter" class="u-full-width">
+                    <option value="">-- Select --</option>
+                    <option value="A">A</option>    
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                        <option value="D">D</option>
+                        <option value="E">E</option>
+                        <option value="F">F</option>
+                        <option value="G">G</option>
+                        <option value="H">H</option>    
+                        <option value="I">I</option>
+                        <option value="J">J</option>
+                        <option value="K">K</option>
+                        <option value="L">L</option>
+                        <option value="M">M</option>
+                        <option value="N">N</option>
+                        <option value="O">O</option>
+                        <option value="P">P</option>
+                        <option value="Q">Q</option>
+                        <option value="R">R</option>
+                        <option value="S">S</option>
+                        <option value="T">T</option>
+                        <option value="U">U</option>
+                        <option value="V">V</option>
+                        <option value="W">W</option>
+                        <option value="X">X</option>
+                        <option value="Y">Y</option>
+                        <option value="Z">Z</option>
+                </select>
+
+<!--Submit button for generating names based on users selections-->
+                <button type="submit"
+                        id="generate-button"
+                        class="button=primary">
+                    Generate Names
+                </button>
+            </form>
+        </div>
+    </div>
+    <div class="container">
+        <div id="content" class="content">            <ul id="name-list" class="name-list"></ul>
+        </div>
+    </div>
+    <div class="button-group">
+       
+        <button id="clear-button" class="button-primary" onclick="clearNames()">Clear Names</button>
+        <button id="generate-random-names" class="button-primary" onclick="generateRandomNames()">Generate Random Names</button>
+    </div>
+
+<!--letter dropdown with letter A through Z-->
+    <script>
+        const letterSelect = document.getElementById("letter");
+        for (let i = 65; i <= 90; i++) {
+            const letter = String.fromCharCode(i);
+            letterSelect.add(new Option(letter, letter));
+        }
+    </script>
+    <script src="bng.js"></script>
+    <footer>© 2026 Jalayah Reed & Emma Cansino</footer>
+</body>
+</html>

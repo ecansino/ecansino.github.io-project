@@ -1,0 +1,104 @@
+
+body {
+    background: #56CCF2; 
+    background: -webkit-linear-gradient(to right, #FFB6C1, #56CCF2);  
+    background: linear-gradient(to right, #FFB6C1, #56CCF2); 
+}
+.content {
+    margin-top: 40px;
+}
+h1 {
+    color: rgb(248, 207, 255);
+    text-align: center;
+    font-size: 34px;
+}
+
+p1 {
+    color: rgb(251, 237, 253);
+    text-align: center;
+    font-size: 19px;
+}
+
+form {
+    background-color: rgb(242, 239, 239);
+    padding: 50px;
+}
+
+.list {
+    list-style: none;
+    width: 80%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #56CCF2; 
+    background: rgb(219, 246, 255); 
+}
+.list li:last-child{
+    margin:0;
+}
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #ffc7df;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#clear-button {
+  background-color: #ffbf91;
+}
+.stork-image {
+    width: 210px;
+    height: 190px;
+    object-fit: cover;
+      margin-bottom: 15px;
+    
+}
+.moon-image {
+    width: 210px;
+    height: 190px;
+display:block;
+margin-left:auto;
+margin-right:auto;
+      margin-bottom: 15px;
+
+    
+}
+#generate-random-names {
+  background-color: #f5ebbe;
+}
+/* Footer Styles */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+
+}
+p {
+    color: white;
+    font-size: 20px;
+text-align: center;
+}
+label {
+    color: rgb(83, 82, 74);
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
